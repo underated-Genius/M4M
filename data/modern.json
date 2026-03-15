@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "pelvic-floor-rehab",
+    "title": "Pelvic Floor Rehabilitation",
+    "region": "Modern Medicine (Global)",
+    "category": "physical",
+    "icon": "💪",
+    "description": "The pelvic floor is the hidden powerhouse of male sexual function. The bulbocavernosus and ischiocavernosus muscles are directly responsible for erection rigidity, ejaculatory force, and urinary continence. Systematic rehabilitation of these muscles outperforms medication for long-term outcomes in a landmark RCT — with zero side effects and permanent benefit.",
+    "culturalContext": "Long overlooked in men's health, pelvic floor physiotherapy was a standard of care in women's health for decades before the 2005 Dorey trial transformed its status in male urology. Today it is recommended as first-line treatment before medication by leading urology associations in the UK, Europe, and increasingly in the USA.",
+    "instructions": [
+      "Find the muscles: stop urination mid-stream. That squeeze is your pelvic floor.",
+      "Slow contractions: hold for 5 seconds, release completely for 5 seconds. Do 15 repetitions.",
+      "Fast flicks: rapid contract-and-release. Do 15 repetitions.",
+      "Perform 3 sets of each type, twice daily — morning and evening.",
+      "Do NOT hold your breath or clench your buttocks — isolate the pelvic floor only.",
+      "Expect meaningful results after 4–8 weeks. Maximum benefit at 3–6 months."
+    ],
+    "benefits": ["erection rigidity", "ejaculatory control", "urinary health", "post-prostatectomy recovery"],
+    "scienceNote": "Dorey et al. (2005, BJU International): pelvic floor muscle training restored erectile function in 40% of participants with arteriogenic ED, and improved function in a further 35.5%. These results were sustained at 6-month follow-up and superior to the control group. No medication achieved comparable long-term outcomes.",
+    "disclaimer": "If pelvic exercises cause pain, pressure, leakage, or worsening symptoms, stop and consult a pelvic floor physiotherapist. Over-tightening (hypertonicity) can worsen some conditions and requires specialist assessment."
+  },
+  {
+    "slug": "nitric-oxide-protocol",
+    "title": "Nitric Oxide Optimisation Protocol",
+    "region": "Modern Sports Medicine / Vascular Biology",
+    "category": "physical",
+    "icon": "⚡",
+    "description": "Nitric oxide (NO) is the molecule behind healthy erections. It signals penile smooth muscle to relax, allowing the corpora cavernosa to fill with blood. ED medications work by prolonging the NO signal. This protocol naturally maximises NO production through diet, exercise, sunlight, and targeted supplementation — addressing the cause, not just the symptom.",
+    "culturalContext": "The discovery of nitric oxide's role in erectile function earned the 1998 Nobel Prize in Physiology or Medicine. Louis Ignarro, one of the three laureates, subsequently advocated for dietary approaches to NO optimisation as an alternative and complement to pharmaceutical intervention. The field has grown substantially since.",
+    "instructions": [
+      "Morning: 10–15 minutes of moderate sunlight exposure on arms and face — UV stimulates skin nitric oxide production.",
+      "Exercise: 2–3 HIIT sessions weekly (20–30 minutes) — the most potent exercise stimulus for NO.",
+      "Diet: eat beets, leafy greens (spinach, rocket), pomegranate, and dark chocolate daily.",
+      "Nasal breathe exclusively during rest and moderate exercise — oral breathing bypasses nasal NO synthesis.",
+      "Supplement: L-citrulline malate 3–6g daily (converts to arginine more efficiently than arginine itself).",
+      "Do NOT use antibacterial mouthwash — it destroys the oral bacteria essential for dietary nitrate conversion."
+    ],
+    "benefits": ["erectile function", "cardiovascular health", "exercise performance", "blood pressure"],
+    "scienceNote": "L-citrulline (1.5g/day) significantly improved erection hardness scores in a 2011 Italian RCT (Cormio et al., Urology). Dietary nitrates from beetroot increased plasma nitrite by 400% in a landmark study (Webb et al., Hypertension, 2008). Exercise-induced NO is the primary mechanism by which aerobic exercise improves erectile function.",
+    "disclaimer": "Do NOT combine NO supplements (especially arginine) with PDE5 inhibitors (Viagra, Cialis, Levitra) — this combination can cause severe hypotension. Always inform your doctor of any supplementation."
+  },
+  {
+    "slug": "testosterone-lifestyle",
+    "title": "Testosterone Optimisation Protocol",
+    "region": "Modern Endocrinology",
+    "category": "lifestyle",
+    "icon": "🔬",
+    "description": "Testosterone levels in men have declined approximately 1% per year since 1980. This is not primarily driven by aging — it is driven by specific, reversible lifestyle factors. This protocol addresses every major modifiable driver simultaneously and can raise testosterone by 20–30% without medication in men with lifestyle-driven suppression.",
+    "culturalContext": "The decline in male testosterone has been documented across multiple longitudinal studies (Travison et al., JCEM, 2007). Environmental contributors include sleep deprivation, sedentary behaviour, processed food, chronic stress, and exposure to endocrine-disrupting chemicals. Each is addressable — and the cumulative effect of addressing them all is substantial.",
+    "instructions": [
+      "Sleep: achieve 7–9 hours nightly — 80% of testosterone is produced during deep sleep stages.",
+      "Lift: resistance training 3–4 times per week, prioritising compound movements: squat, deadlift, bench press, row.",
+      "Eat fat: testosterone is synthesised from cholesterol — include eggs, olive oil, avocado, and fatty fish daily.",
+      "Zinc: 25–40mg elemental zinc daily (from oysters, red meat, pumpkin seeds, or a quality supplement).",
+      "Minimise plastics: xenoestrogens in plastics (BPA, phthalates) directly suppress testosterone. Use glass, stainless steel, and ceramic.",
+      "Reduce alcohol: even moderate alcohol consumption suppresses testosterone production in the testes."
+    ],
+    "benefits": ["testosterone increase", "muscle mass", "libido", "mood", "energy"],
+    "scienceNote": "Leproult & Van Cauter (JAMA, 2011): restricting sleep to 5 hours per night for one week reduced daytime testosterone by 10–15% — equivalent to aging 10–15 years. Resistance training acutely increases testosterone by 15–25% and chronically elevates resting levels (Kraemer & Ratamess, 2005).",
+    "disclaimer": "If you suspect clinically low testosterone (symptoms: fatigue, reduced libido, mood changes, muscle loss), request a morning blood test. Lifestyle measures are complementary to, not a replacement for, medical evaluation and treatment."
+  },
+  {
+    "slug": "mindfulness-sex-therapy",
+    "title": "Mindfulness-Based Sexual Health",
+    "region": "Modern Psychology / Cognitive Behavioural Therapy",
+    "category": "mindset",
+    "icon": "🧠",
+    "description": "Performance anxiety and 'spectatoring' (mentally stepping outside yourself to observe and evaluate your performance) are the two primary causes of psychogenic ED. Mindfulness-based cognitive therapy (MBCT) directly interrupts these patterns through neurological rewiring — producing measurable changes in brain structure and function in as few as 8 weeks of daily practice.",
+    "culturalContext": "Pioneered by Dr. Lori Brotto at the University of British Columbia and grounded in Jon Kabat-Zinn's MBSR programme, mindfulness-based sex therapy has been integrated into urology clinics across North America and Europe. Functional MRI studies show it reduces activity in the self-referential default mode network — the neural substrate of spectatoring.",
+    "instructions": [
+      "Daily 10-minute body scan: lie down and focus attention slowly from feet to head, noticing sensations without judgment.",
+      "When intrusive sexual thoughts arise during non-sexual contexts, simply observe them without engaging or suppressing.",
+      "During intimacy: anchor attention to one specific physical sensation — warmth, texture, pressure, or rhythm.",
+      "When you notice 'spectatoring' beginning, gently and without self-criticism return focus to the chosen physical sensation.",
+      "Keep a brief daily journal noting what you observed, without evaluation.",
+      "Commit to 8 weeks of daily practice. The neurological changes are cumulative."
+    ],
+    "benefits": ["eliminates spectatoring", "reduces performance anxiety", "improves sensation", "treats psychogenic ED"],
+    "scienceNote": "Brotto et al. (Journal of Sexual Medicine, 2021): MBCT significantly improved sexual desire, arousal, and satisfaction across multiple outcome measures. fMRI shows reduced default mode network activity (the 'spectator' network) after 8 weeks of mindfulness practice. Effect sizes are comparable to cognitive behavioural therapy.",
+    "disclaimer": "Severe sexual dysfunction, trauma history, or complex relationship conflict may require the support of a qualified sex therapist or psychologist. Mindfulness is a powerful complement but not always sufficient alone."
+  },
+  {
+    "slug": "sleep-architecture",
+    "title": "Sleep Architecture & Sexual Health",
+    "region": "Modern Sleep Medicine",
+    "category": "lifestyle",
+    "icon": "🌙",
+    "description": "Nocturnal penile tumescence (NPT) — erections that occur during REM sleep — happens 3–5 times nightly in healthy men. This is the body's mechanism for oxygenating and physiologically rehabilitating penile tissue. Sleep disruption reduces NPT frequency, accelerates erectile tissue atrophy, and suppresses testosterone production. Optimising sleep is the single highest-yield lifestyle intervention for sexual health.",
+    "culturalContext": "The link between sleep and erectile health was first formally documented in the 1960s when sleep laboratories began measuring NPT. Urologists now use NPT testing to distinguish psychogenic from vasculogenic ED — if erections occur during sleep but not with a partner, the cause is psychological. Today, improving sleep quality is the first recommendation in most urology practice guidelines.",
+    "instructions": [
+      "Maintain a consistent sleep-wake time within 30 minutes — even on weekends. Circadian consistency is crucial.",
+      "Temperature: sleep in a room below 18°C (65°F) — the drop in core temperature initiates and maintains sleep.",
+      "Darkness: complete blackout. Light exposure at night suppresses melatonin and fragments REM sleep.",
+      "Avoid alcohol within 4 hours of sleep — it suppresses REM and reduces NPT frequency.",
+      "Last large meal 3 hours before sleep — digestion competes with sleep architecture.",
+      "No screens 60–90 minutes before bed. Use reading, stretching, or meditation to wind down."
+    ],
+    "benefits": ["testosterone production", "NPT frequency", "penile tissue health", "mood", "cognitive function"],
+    "scienceNote": "Leproult & Van Cauter (JAMA, 2011): men sleeping less than 5 hours had testosterone levels equivalent to men 10–15 years older. Tasali et al. (JAMA, 2022): increasing sleep from 6 to 8.5 hours raised testosterone by 15% within two weeks in young men with no other intervention.",
+    "disclaimer": "If you snore heavily, stop breathing during sleep, or wake chronically unrefreshed despite adequate time in bed, get evaluated for sleep apnea — a major, treatable driver of both low testosterone and erectile dysfunction."
+  },
+  {
+    "slug": "cardiovascular-ed-link",
+    "title": "The Heart–Erection Connection",
+    "region": "Modern Cardiology / Sexual Medicine",
+    "category": "health",
+    "icon": "❤️",
+    "description": "An erection is a vascular event. The penis requires healthy arteries that can dilate rapidly on demand. ED is now recognised as a sentinel symptom of cardiovascular disease — the first warning signal that appears 3–5 years before a cardiac event, because penile arteries (1–2mm) show atherosclerosis before coronary arteries (3–4mm). Understanding this connection is potentially life-saving.",
+    "culturalContext": "The 2018 European Society of Cardiology guidelines formally listed erectile dysfunction as an independent cardiovascular risk factor — a watershed moment that transformed how both cardiologists and sexual medicine specialists approach men presenting with ED. The 'artery size hypothesis' has been validated across multiple large prospective studies.",
+    "instructions": [
+      "If you have new-onset ED, request a full cardiovascular workup: lipids, blood pressure, fasting glucose, HbA1c.",
+      "Know your numbers: blood pressure below 120/80, LDL below 100 mg/dL, fasting glucose below 100 mg/dL.",
+      "Walk 8,000–10,000 steps daily — the most accessible cardiovascular intervention with the strongest evidence.",
+      "Adopt a Mediterranean diet: this has the strongest evidence for both cardiovascular and erectile health.",
+      "Quit smoking if applicable — tobacco causes direct arterial damage and is among the strongest modifiable risk factors for ED.",
+      "If risk factors are present, work with your doctor on a proactive management plan."
+    ],
+    "benefits": ["early disease detection", "cardiovascular health", "long-term erectile health", "longevity"],
+    "scienceNote": "Montorsi et al. (European Urology, 2003): in men with acute coronary syndrome, 67% reported ED symptoms an average of 38.8 months before the cardiac event. Treating cardiovascular risk factors consistently improves erectile function without any targeted ED intervention.",
+    "disclaimer": "New or worsening erectile dysfunction, especially in men over 40, warrants medical evaluation to rule out cardiovascular causes. Do not self-treat without a proper medical assessment."
+  },
+  {
+    "slug": "box-breathing-performance",
+    "title": "Box Breathing for Sexual Performance",
+    "region": "Modern Performance Psychology",
+    "category": "breathwork",
+    "icon": "📦",
+    "description": "Box breathing (4-4-4-4) is used by Navy SEALs, elite surgeons, and high-performance athletes to achieve rapid, reliable calm under pressure. Applied to sexual health, it is the fastest evidence-based intervention for acute performance anxiety — directly counteracting the sympathetic nervous system activation that prevents erections.",
+    "culturalContext": "Popularised by US Navy SEAL Commander Mark Divine and adopted by military and elite sports performance programmes globally, box breathing draws on ancient pranayama principles translated into a rigorous protocol for high-stakes situations. Its effectiveness in acute stress reduction is extensively documented in military and sports performance literature.",
+    "instructions": [
+      "Inhale slowly through the nose for exactly 4 counts.",
+      "Hold the breath for 4 counts — lungs full.",
+      "Exhale slowly through the mouth for 4 counts.",
+      "Hold with lungs empty for 4 counts.",
+      "This is one complete cycle. Perform 4–6 cycles.",
+      "The key is the rhythm — the 4:4:4:4 ratio activates the vagus nerve within 2–3 cycles.",
+      "Practise daily and use immediately before or during any performance anxiety moment."
+    ],
+    "benefits": ["acute anxiety relief", "present-moment focus", "heart rate reduction", "erectile function"],
+    "scienceNote": "Diaphragmatic breathing with equal inhale-hold-exhale ratio activates the vagus nerve and increases heart rate variability within 90 seconds (measured via HRV monitors in sports research). Sympathetic activation is measurably reduced, directly supporting erectile function.",
+    "disclaimer": "If panic attacks are frequent, severe, or debilitating, seek support from a psychologist or psychiatrist. Breathwork is highly effective for mild-to-moderate anxiety but is not a replacement for clinical treatment of anxiety disorders."
+  },
+  {
+    "slug": "cold-therapy",
+    "title": "Cold Therapy & Hormonal Optimisation",
+    "region": "Modern Sports Science / Neuroendocrinology",
+    "category": "physical",
+    "icon": "🧊",
+    "description": "Cold water exposure triggers the cold shock response, generating a 300%+ surge in norepinephrine, activating brown adipose tissue, and supporting testicular health through the temperature-regulation pathway. The testes are externally positioned precisely because spermatogenesis and testosterone production require 2–4°C below core body temperature.",
+    "culturalContext": "Cold exposure protocols have historical roots in Spartan warrior culture, Scandinavian sauna-cold cycles, Russian banya tradition, and Japanese Misogi water rituals. Modern application was systematised by Wim Hof's documented feats and subsequent peer-reviewed research, and has been adopted by elite sports science and military performance programmes worldwide.",
+    "instructions": [
+      "Begin with 30 seconds of cold water at the end of your regular shower.",
+      "Increase by 15 seconds weekly until you reach 2–3 minutes of full cold.",
+      "Morning cold exposure has the greatest hormonal effect — cortisol's natural morning peak amplifies the norepinephrine response.",
+      "Progress to cold plunge (10–15°C) for 2–4 minutes after adaptation to cold showers.",
+      "Avoid intense heat exposure (sauna, hot bath) within 2 hours before cold therapy.",
+      "The initial discomfort passes in 30–60 seconds — maintaining calm breathing through this transition is the practice."
+    ],
+    "benefits": ["norepinephrine surge", "testicular health", "mood elevation", "metabolic activation", "resilience"],
+    "scienceNote": "Kox et al. (PNAS, 2014): cold exposure with breathing techniques produced 300% increase in plasma norepinephrine. Epididymal temperature of 33–35°C is required for optimal testosterone production. Men who sleep with adequate testicular cooling maintain higher testosterone than those who do not.",
+    "disclaimer": "Contraindicated in cardiovascular disease, Raynaud's syndrome, cold urticaria, peripheral artery disease, and uncontrolled hypertension. Start gradually. Never submerge alone or in unsupervised conditions."
+  },
+  {
+    "slug": "mediterranean-diet",
+    "title": "Mediterranean Diet for Erectile Health",
+    "region": "Modern Nutritional Medicine",
+    "category": "nutrition",
+    "icon": "🫒",
+    "description": "The Mediterranean diet has the strongest evidence base of any dietary pattern for both cardiovascular health and erectile function. A 2021 IIEF-5 study found men adhering most closely to the Mediterranean pattern had 40% lower odds of ED. The diet works through multiple simultaneous pathways: endothelial function, nitric oxide, testosterone, and inflammation reduction.",
+    "culturalContext": "The traditional Mediterranean diet — documented by Ancel Keys in the Seven Countries Study and refined through decades of research — represents the dietary wisdom of ancient Greece, southern Italy, and the Levantine coast. These populations historically had lower rates of cardiovascular disease and sexual dysfunction than northern European counterparts.",
+    "instructions": [
+      "Foundation: extra virgin olive oil as the primary fat — 3–4 tablespoons daily on food.",
+      "Vegetables: 4–6 servings of vegetables daily, emphasising leafy greens, tomatoes, and aubergine.",
+      "Fish: 2–3 servings of oily fish weekly — salmon, sardines, mackerel, anchovies.",
+      "Legumes: 3–4 servings of legumes weekly — lentils, chickpeas, beans.",
+      "Moderate red wine: 1–2 glasses daily with food (optional — the benefit is modest and dose-dependent).",
+      "Minimise: processed foods, refined sugar, industrial seed oils, and ultra-processed meat."
+    ],
+    "benefits": ["endothelial function", "testosterone", "nitric oxide", "anti-inflammatory", "cardiovascular"],
+    "scienceNote": "Esposito et al. (Journal of Sexual Medicine, 2010): Mediterranean diet adherence significantly improved IIEF-5 scores in men with metabolic syndrome and ED. A 2021 meta-analysis confirmed robust association. Mechanism: polyphenols, omega-3s, and olive oil synergistically improve endothelial nitric oxide synthase activity.",
+    "disclaimer": "Dietary changes are most effective as part of a comprehensive lifestyle approach. For established ED, dietary improvement is complementary to — not a replacement for — medical evaluation and treatment."
+  },
+  {
+    "slug": "intermittent-fasting-hormones",
+    "title": "Time-Restricted Eating & Male Hormones",
+    "region": "Modern Metabolic Science",
+    "category": "nutrition",
+    "icon": "⏰",
+    "description": "Time-restricted eating (16:8 intermittent fasting) elevates growth hormone by 200–2,000%, improves insulin sensitivity, and reduces sex hormone binding globulin (SHBG) — thereby increasing the amount of free, biologically active testosterone. The fasting state also activates autophagy, the body's cellular repair process, improving every organ system including the reproductive system.",
+    "culturalContext": "Fasting is embedded in virtually every major spiritual and medical tradition globally — Ramadan, Yom Kippur, Buddhist precepts, Orthodox Christian fasting, Ayurvedic dinacharya. Modern science has now decoded the precise molecular mechanisms explaining why ancient traditions universally prescribed voluntary fasting as a pathway to health and clarity.",
+    "instructions": [
+      "Eat within an 8-hour window daily — for example, 12:00pm to 8:00pm.",
+      "Break the fast with a high-protein, high-fat meal to support testosterone production.",
+      "Maintain total adequate caloric intake — fasting does not mean under-eating.",
+      "Train in a fasted state (morning) for the maximum growth hormone response.",
+      "Hydrate well during fasting hours: water, black coffee, and plain tea are all permitted.",
+      "Allow 4–6 weeks of consistent practice before evaluating hormonal benefit."
+    ],
+    "benefits": ["growth hormone elevation", "SHBG reduction", "free testosterone increase", "insulin sensitivity", "cellular repair"],
+    "scienceNote": "Ho et al. (Journal of Clinical Endocrinology): two weeks of alternate-day fasting increased growth hormone pulse amplitude significantly. Intermittent fasting consistently reduces SHBG in multiple trials, increasing bioavailable testosterone by 5–15% without any other intervention.",
+    "disclaimer": "Intermittent fasting is not suitable for those with a history of eating disorders, type 1 diabetes, those on insulin or sulfonylureas, or those who are underweight. Consult your doctor before beginning if you have any chronic metabolic condition."
+  }
+]

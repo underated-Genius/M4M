@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/guide/breathwork/page": "app/guide/breathwork/page.js",
+  "/guide/symptom-checker/page": "app/guide/symptom-checker/page.js",
+  "/wisdom/[pillar]/page": "app/wisdom/[pillar]/page.js",
+  "/wisdom/[pillar]/[slug]/page": "app/wisdom/[pillar]/[slug]/page.js",
+  "/guide/red-flags/page": "app/guide/red-flags/page.js"
+}
